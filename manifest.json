@@ -1,0 +1,22 @@
+{
+    "id": "org.stremio.hellspy",
+    "version": "0.0.1",
+    "name": "Hellspy",
+    "description": "Hellspy.to addon for Stremio",
+    "resources": [
+        "stream"
+    ],
+    "types": [
+        "movie",
+        "series"
+    ],
+    "idPrefixes": [
+        "tt",
+        "kitsu"
+    ],
+    "catalogs": [],
+    "stremioAddonsConfig": {
+        "issuer": "https://stremio-addons.net",
+        "signature": ""
+    }
+}
